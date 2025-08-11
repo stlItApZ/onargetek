@@ -100,4 +100,32 @@ document.addEventListener('DOMContentLoaded', function () {
             counter: false,
         });
     }
+
+    // Product Search Functionality
+    const searchInput = document.getElementById('productSearchInput');
+    if (searchInput) {
+        const productCards = document.querySelectorAll('.product-showcase-card');
+        const noResultsMessage = document.getElementById('noResultsMessage');
+
+        searchInput.addEventListener('keyup', (e) => {
+            const searchTerm = e.target.value.toLowerCase();
+            let visibleProducts = 0;
+
+            productCards.forEach(card => {
+                const productName = card.querySelector('h3').textContent.toLowerCase();
+                if (productName.includes(searchTerm)) {
+                    card.style.display = 'block';
+                    visibleProducts++;
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+
+            if (visibleProducts === 0) {
+                noResultsMessage.style.display = 'block';
+            } else {
+                noResultsMessage.style.display = 'none';
+            }
+        });
+    }
 }); 

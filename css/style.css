@@ -762,9 +762,41 @@ html, body {
 
 /* Products Showcase Page */
 .products-showcase-page .products-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 30px;
+}
+
+.product-search-bar {
+    margin-bottom: 40px;
+}
+
+#productSearchInput {
+    width: 100%;
+    padding: 18px 25px;
+    font-size: 16px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    font-family: var(--font-family);
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+}
+
+#productSearchInput:focus {
+    outline: none;
+    border-color: var(--primary-color);
+    box-shadow: 0 4px 15px rgba(147, 112, 2, 0.2);
+}
+
+.no-results-message {
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 18px;
+    color: #888;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    margin-top: 30px;
 }
 
 .product-showcase-card {
@@ -772,7 +804,8 @@ html, body {
     border-radius: 10px;
     overflow: hidden;
     box-shadow: 0 5px 15px rgba(0,0,0,0.05);
-    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease;
+    flex: 0 1 320px; /* Do not grow, allow shrink, base width 320px */
 }
 
 .product-showcase-card:hover {

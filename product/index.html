@@ -52,7 +52,7 @@
 
     <main>
         <section class="page-title-section"
-            style="background-image: url('https://images.unsplash.com/photo-1581092921434-0d82914d5a89?q=80&w=2070&auto=format&fit=crop');">
+            style="background-image: url('../assets/images/products/bassiz-kanullu-kompresyon-vidalar.jpg');">
             <div class="container">
                 <h1>Ürünlerimiz</h1>
                 <p class="product-breadcrumb"><a href="../index.html">Ana Sayfa</a> / Ürünler</p>
@@ -61,20 +61,11 @@
 
         <section class="products-showcase-page section-padding">
             <div class="container">
+                <div class="product-search-bar" data-aos="fade-up">
+                    <input type="text" id="productSearchInput" placeholder="Ürün adıyla arayın...">
+                </div>
                 <div class="products-grid">
-                    <!-- Card 1: Kansellöz Vidalar -->
-                    <div class="product-showcase-card" data-aos="fade-up">
-                        <div class="card-image">
-                            <img src="../assets/images/products/kanselloz-vidalar.jpg" alt="Kansellöz Vidalar">
-                        </div>
-                        <div class="card-content">
-                            <h3>Kansellöz Vidalar</h3>
-                            <p>Spongioz kemik yapısında üstün fiksasyon sağlayan vidalar.</p>
-                            <a href="kanselloz-vidalar/" class="btn-secondary">Detayları İncele</a>
-                        </div>
-                    </div>
-
-                    <!-- Diğer ürün kategorileri için kartlar buraya eklenebilir -->
+                    <!-- Ürün Kartları -->
                     <div class="product-showcase-card" data-aos="fade-up" data-aos-delay="100">
                         <div class="card-image">
                             <img src="../assets/images/products/bassiz-kanullu-kompresyon-vidalar.jpg"
@@ -106,6 +97,9 @@
                             <a href="kortikal-vidalar/" class="btn-secondary">Detayları İncele</a>
                         </div>
                     </div>
+                </div>
+                <div id="noResultsMessage" class="no-results-message" style="display: none;">
+                    Aradığınız kritere uygun ürün bulunamadı.
                 </div>
             </div>
         </section>
